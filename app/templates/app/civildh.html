@@ -1,0 +1,42 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Introduction – Nepal Engineering College{% endblock %}
+
+{% block content %}
+
+<style>
+  .civildh-link {
+    text-align: center;
+    margin: 40px auto;
+  }
+
+  .civildh-link p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+  }
+
+  .civildh-link a {
+    font-size: 18px;
+    color: #007bff;
+    text-decoration: none;
+  }
+
+  .civildh-link a:hover {
+    text-decoration: underline;
+  }
+</style>
+
+<section class="civildh-section">
+  {% if civildh and civildh.link %}
+  <div class="civildh-link">
+    <p>Click below to view the Civil and Dh Engineering department's result:</p>
+    <a href="{{ civildh.link }}" target="_blank">View Civil and Dh Engineering Result</a>
+  </div>
+  {% endif %}
+</section>
+
+
+{% endblock %}
+

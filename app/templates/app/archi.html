@@ -1,0 +1,81 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}The Architecture{% endblock %}
+
+{% block content %}
+<style>
+  .architecture-description {
+    text-align: center;
+    line-height: 1.5;
+    margin: 30px auto;     /* top/bottom 30px, left/right auto */
+    max-width: 800px;
+    color: #000000;
+  }
+
+  .faculty-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 30px;
+  }
+
+  @media (max-width: 600px) {
+    .faculty-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .faculty-card {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .faculty-card img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+</style>
+
+
+
+<section class="civil-section">
+  {% if archi %}
+  <div class="architecture-image">
+    <img src="{{ archi.image.url }}" alt="deto" style="width:100%; max-height:400px; object-fit:cover;">
+  </div>
+  <div class="architecture-description">
+    <h2>{{ archi.title }}</h2>
+    <p>{{ archi.description }}</p>
+  </div>
+  
+  {% endif %}
+</section>
+
+<!-- Faculty Grid -->
+<section class="faculty-section">
+  <h2>Faculty Members</h2>
+  <div class="faculty-grid">
+    {% for faculty in faculty_members %}
+    <div class="faculty-card">
+      {% if faculty.image %}
+        <img src="{{ faculty.image.url }}" alt="{{ faculty.name }}">
+      {% else %}
+        <img src="{% static 'images/default-profile.png' %}" alt="No Image">
+      {% endif %}
+      <h3>{{ faculty.name }}</h3>
+      <p>{{ faculty.position }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+
+
+{% endblock %}

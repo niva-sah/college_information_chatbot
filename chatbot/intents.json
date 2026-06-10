@@ -1,0 +1,807 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi!", "Hello", "Hey", "Good morning","hy","hyy","how are you?","is any there?","good day","whats up","heyy","whatsup"],
+      "responses": ["Hello!", "Hello! How can I help you", "Hi there!","good to see you again"]
+    },
+    {
+      "tag": "goodbye!",
+      "patterns": ["Bye", "See you later", "Goodbye"],
+      "responses": ["See you!", "Goodbye!", "Take care!"]
+    },
+    {  
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful"],
+      "responses": ["You're welcome!","welcome", "No problem!", "Anytime!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name?", "Who are you?","name","your name"],
+      "responses": ["I'm a NEC  Chatbot!"]
+    },
+    {
+      "tag": "college_name",
+      "patterns": ["What is your college name?","what is your college name","whats college nane?","college name", "Which college do you go to?","College name please","Tell me the name of the engineering college"],
+      "responses": ["My college name is Nepal Engineering College."]
+    },
+     {
+      "tag": "creator", 
+      "patterns": ["Who created you?", "Who is your developer?", "Who made you?"], 
+      "responses": ["I was created by Niva Sah."]
+     },
+    {
+     "tag": "hours",
+      "patterns": [
+     
+       
+        "What are your hours of operation?",
+        "timing of college",
+        " college timing",
+       "working days",
+         "when are you guys open",
+        "what are your hours",
+        "hours of operation",
+      
+        "college timing",
+      
+      "tell something about college timing",
+     
+        "when should i come to college",
+     "when should i attend college",
+      
+     "college timing",
+     "timing college"
+      ], 
+       "responses": ["The college is open from 7:30am to 2:50pm, Sunday to Thursday."]  
+   },
+     {
+    "tag": "contact", 
+        "patterns": ["How can I contact the college?", 
+        "What is the college telephone number?",
+         "Can I get your contact number?",
+          "more info",
+        "contact info",
+         "how to contact college",
+       "college telephone number",
+        "college number",
+       "What is your contact no",
+       "Contact number?",
+       "how to call you",
+      "College phone no?",
+       "how can i contact you",
+       "Can i get your phone number",
+     "how can i call you",
+     "phone number",
+      "phone no",
+        "call"
+        ], 
+        "responses": ["You can contact the college at 01-5221006."]
+    }, 
+    {
+     "tag": "courses",
+      "patterns": ["What courses are offered in the college?",
+       "Can you tell me about the available courses?", 
+       "What are the branches in the college?",
+       "how many courses?",
+       "list of courses",
+    "list of courses offered",
+    "list of courses offered in NEC",
+    "what are the courses offered in your college?",
+    "courses?",
+    "courses offered",
+    "courses offered in NEC",
+    "courses you offer",
+    "branches?",
+    "courses available at NEC?",
+    "branches available at NEC?",
+    "what are the courses in NEC?",
+    "what are branches in NEC?",
+    "what are courses in NEC?",
+    "branches available in NEC?",
+    "can you tell me the courses available in NEC?",
+    "can you tell me the branches available in NEC?"
+
+      ], 
+     "responses": ["The college offers courses in  Computer Science and Engineering, Civil Engineering, Civil and Rural Engineering, Electrical and Electronics Engineering, Electronics and Communication Engineering, Architecture Engineering and Science and Humanities Engineering"]
+    },
+    {
+  "tag": "fees",
+  "patterns": [
+    "How much is the college fee?",
+    "Tell me about the fees",
+    "Tell me the fee structure",
+    "What is the tuition fee?",
+    "information about fee",
+    "information on fee",
+     "tell me the fee",
+   "college fee",
+   "fee per semester",
+   "what is the fee of each semester",
+     "what is the fees of each year",
+     "what is fee",
+     "what is the fees",
+     "how much is the fees",
+     "fees for first year",
+         "fees",
+        "about the fees",
+      "tell me something about the fees"
+  ],
+  "responses": [
+    "For detailed fee information, please visit the official NEC website: https://www.nec.edu.np"
+  ]
+},
+
+    { 
+      "tag": "location", 
+      "patterns": ["Where is the college located?",
+      "college located",
+       "What is the college address?", 
+      "How can I reach the college?",
+        "college is located at",
+       "where is college",
+       "address of college",
+        "how to reach college",
+        "college location",
+         "college address",
+       "wheres the college",
+       "how can I reach college",
+       "what is the address of college",
+        "address",
+        "location"
+    ], 
+      "responses": ["The college is located at Bhaktapur Road, Changunarayan 44801. You can find the location on Google Maps."] 
+    },
+    {
+      "tag": "hostel",
+    "patterns": [
+      "Does the college provide hostel facilities?",
+       "Where is the hostel located?", 
+       "What are the hostel fees?",
+       "hostel facility",
+        "hostel servive",
+       "hostel location",
+       "hostel address",
+        "hostel facilities",
+       "hostel fees",
+       "Does college provide hostel",
+       "Is there any hostel",
+       "Where is hostel",
+       "do you have hostel",
+       "do you guys have hostel",
+        "hostel",
+      "hostel capacity",
+     "what is the hostel fee",
+     "how to get in hostel",
+    "what is the hostel address",
+    "how far is hostel from college",
+        "hostel college distance",
+      "where is the hostel",
+    "distance between college and hostel",
+    "distance between hostel and college"
+      ], 
+     "responses": [
+      "Yes, the college provides hostel services for both boys and girls. The hostels are located near the college premises. The fees vary depending on the room type and facilities. Please contact the administration office for detailed hostel fee structure."]
+    },
+    {
+  "tag": "events",
+  "patterns": [
+    "What events are organized in the college?",
+    "Are there any upcoming events?",
+    "Tell me about the college events.",
+    "Can you tell me about events happening at NEC?",
+    "Any college programs or festivals coming up?",
+    "events organised",
+    "list of events",
+    "list of event organised in college",
+    "list of events conducted in college",
+    "What events are conducted in college",
+    "Are there any event held at college",
+     "Events?",
+     "functions",
+     "what are the events",
+     "tell me about events",
+      "what about events"
+  ],
+  "responses": [
+    "Our college organizes various events throughout the year including technical fests, cultural programs and workshops.",
+    "NEC regularly holds events like project exhibitions, and guest lectures.",
+    "Yes, NEC hosts a range of events such as exhibitions, sports week. Stay connected through notice boards and official announcements for the latest updates."
+  ]
+},
+
+    
+    {
+      "tag": "library", 
+      "patterns": ["Does the college have a library?", "Where is the library located?", "What are the library timings?"], 
+      "responses": ["Yes, the college has a library. The library is located in Computer Building. The timings are from 7:30am to 2:50pm, Sunday to Thursday."] 
+    },
+    {
+      "tag": "facilities",
+      "patterns": ["What facilities are available in the college?", "Tell me about the college facilities.", "Do you have a sports complex?", "facilities",  "facilities in college"], 
+      "responses": ["The college provides various facilities including a sports complex, labs, cafeteria, and a library."]
+    },
+    
+    {
+      "tag": "placement",
+      "patterns": ["How are the placements in the college?", "Tell me about the college placements.", "What is the placement record?","opportunity placement"],
+      "responses": ["The college has a good placement record. Many reputed companies visit our campus for recruitment."]
+   },
+   {
+    "tag": "college_choice",
+     "patterns": ["Why did you choose this college?", "What made you decide to attend this college?"],
+     "responses": ["I chose this college because of its strong academic reputation, excellent faculty, and a wide range of courses offered."] 
+   },
+   {
+    "tag": "strengths",
+     "patterns": ["What are your school's strengths?", "What makes your college stand out?"], 
+     "responses": ["Our college excels in providing quality education, fostering a supportive learning environment, and offering a wide range of extracurricular activities."]
+   },
+    {
+     "tag": "accessibility",
+      "patterns": ["How accessible are administrators, registrars, financial aid officers, etc.?", "Can students easily reach out to college staff when needed?"], 
+     "responses": ["The college administration strives to maintain accessibility for students. Office hours and contact information for various staff members are available for student assistance."] 
+    },
+   {
+     "tag": "academics_majors",
+     "patterns": ["What majors are popular?", "Which fields of study have a high enrollment?", "What are the most sought-after majors in your college?"],
+     "responses": ["Popular majors in our college include Computer Science, Civil Engineering."]
+   },
+  
+   {
+      "tag": "professors_teachers", 
+     "patterns": ["Are your professors good teachers?", "How is the quality of teaching at your college?", "Do you have experienced faculty?"], 
+     "responses": ["Our college prides itself on having experienced and dedicated faculty members who are committed to providing quality education."] 
+   },
+   {
+     "tag": "professors_office_hours",
+     "patterns": ["Do your professors hold office hours, and will they meet with you outside of class?", "Are professors available for one-on-one meetings?", "Can students easily meet with professors?"],
+      "responses": ["Most professors at our college hold regular office hours and are available for one-on-one meetings to address student queries and provide additional guidance."] 
+   },
+    
+   {
+     "tag": "class_format", 
+     "patterns": ["Are your classes lecture-based or discussion-based?", "How are the classes structured?", "What's the typical format of a class?"],
+     "responses": ["The class format can vary depending on the subject and the instructor's teaching style. Some classes may be lecture-based, while others may involve more interactive discussions and group activities."]
+   },
+    
+   {
+     "tag": "collaborative_work",
+     "patterns": ["How often are collaborative work or group presentations required?", "Do you have a lot of group projects?", "Is there an emphasis on teamwork?"],
+      "responses": ["Collaborative work and group presentations are part of the learning experience at our college. Students often engage in group projects to enhance teamwork and develop important skills."]
+   },
+   {
+     "tag": "tutoring_programs",
+     "patterns": ["Do students use any on-campus tutoring programs or writing centers?", "Are there resources available for academic support?", "How can I get tutoring assistance?"],
+      "responses": ["Our college provides on-campus tutoring programs and writing centers to support students in their academic endeavors. These resources can help students with subject-specific assistance and writing skills."]
+   },
+   
+   {
+     "tag": "class_size",
+     "patterns": ["How big are your classes?", "Are the class sizes large or small?", "Do you have small class sizes?","class size"],
+      "responses": ["Class sizes can vary depending on the course and program. While some classes may have a larger enrollment, others, especially upper-level courses, tend to have smaller class sizes for more personalized attention."]
+   },
+   {
+     "tag": "professor_research",
+      "patterns": ["Are professors available for research with students?", "Can students engage in research projects with faculty?", "How can I get involved in research at your college?"],
+     "responses": ["Faculty members at our college actively engage in research, and students often have opportunities to collaborate on research projects. You can reach out to professors in your field of interest to inquire about research opportunities."]
+   },
+   
+   {
+     "tag": "typical_day",
+      "patterns": ["What's a typical day like?", "Can you describe a day in the life of a student?", "What's the daily routine at your college?"],
+     "responses": ["A typical day as a student involves attending classes, engaging in study sessions, participating in extracurricular activities, and utilizing campus resources. Each student's daily routine may vary based on their schedule and interests."]
+   },
+   
+   {
+     "tag": "weekend_activities",
+     "patterns": ["What do you do on the weekends?", "Are there weekend activities or events?", "How do students spend their weekends?"],
+      "responses": ["On weekends, students often take part in campus events, recreational activities, social gatherings, and may also use the time for relaxation and personal pursuits."]
+   },
+   
+   {
+     "tag": "study_locations",
+     "patterns": ["Where do you like to study?", "What are some good study spots?", "Are there quiet places to study on campus?"],
+      "responses": ["There are several study spots on campus, including libraries, study lounges, coffee shops, and outdoor seating areas. It's important to find a location that suits your study preferences and helps you focus."]
+   },
+    
+   {
+     "tag": "computer_labs",
+     "patterns": ["Are there enough computer labs?", "How accessible are the computer labs?", "Is there a shortage of computer lab facilities?"],
+      "responses": ["Our college provides an ample number of computer labs across campus. These labs are accessible to students and equipped with the necessary technology and software needed for academic work."]
+   },
+   {
+     "tag": "campus_wifi",
+     "patterns": ["How is the WiFi on campus?", "Is the campus WiFi reliable?", "Are there any connectivity issues with the WiFi?"],
+      "responses": ["The campus WiFi network is designed to provide reliable internet connectivity to students, faculty, and staff. However, occasional connectivity issues may arise, which are usually promptly addressed by the IT department."]
+   },
+   {
+     "tag": "sports_popularity",
+     "patterns": ["Are sports popular?", "Do many students participate in sports?", "What's the athletic culture like at your college?"],
+      "responses": ["Sports are popular at our college, and many students participate in various athletic activities. We have a range of sports teams, intramural sports, and fitness programs to cater to different interests and skill levels."]
+   },
+   {
+     "tag": "friendly_students",
+     "patterns": ["Are the students here friendly?", "Is it easy to make friends?", "Do students interact with each other?"],
+      "responses": ["Yes, the students here are generally friendly and welcoming. The college environment provides ample opportunities to meet new people, make friends, and form meaningful connections both inside and outside the classroom."]
+   },
+    {
+       "tag": "campus_diversity",
+       "patterns": ["Is there diversity on campus?", "Are there students from different cultural backgrounds?", "Does the college promote diversity and inclusion?"],
+        "responses": ["Yes, our college values diversity and strives to create an inclusive campus community. Students from different cultural backgrounds, ethnicities, and countries contribute to the diverse fabric of our college community."]
+    },
+   {
+     "tag": "internship_opportunities",
+     "patterns": ["Are internships available? How do you find them?", "What internship opportunities are there?", "How does the college support students in finding internships?"],
+     "responses": ["Internship opportunities are available for students, and the college often provides resources and support to help students find and secure internships. The college's career services office and faculty advisors can offer guidance in exploring and applying for internships."]
+   },
+   
+   {
+    "tag": "career_services",
+     "patterns": ["Is Career Services helpful?", "What services does the career center provide?", "How effective is the college's career guidance?"],
+      "responses": ["Career Services at our college offers various resources and assistance to help students with career exploration, resume building, job search strategies, interview preparation, and more. Many students find the career guidance helpful in their professional development."]
+   },
+   
+   {
+     "tag": "mentorship_program",
+      "patterns": ["Do you have a mentor?", "Is there a mentorship program?", "How can students connect with mentors?"],
+     "responses": ["Our college may have a mentorship program or opportunities for students to connect with mentors. These programs facilitate valuable guidance and support from experienced individuals who can provide insights and advice on academic and career paths."]
+   },
+   {
+     "tag": "leadership_opportunities",
+      "patterns": ["What options exist for leadership skills on campus?", "Are there leadership programs or positions?", "How can students develop leadership skills?"],
+     "responses": ["Our college offers various opportunities for students to develop leadership skills. Students can join student government, clubs, or organizations that provide leadership positions, participate in leadership workshops or programs, and engage in community service to foster leadership qualities."]
+   },
+   {
+     "tag": "service_learning",
+      "patterns": ["What options exist for service learning in the community?", "Are there community service programs?", "How can students get involved in community service?"],
+     "responses": ["Our college often encourages service learning and community engagement. Students can get involved in community service programs, volunteer with local organizations, participate in service-learning courses, or join campus initiatives dedicated to making a positive impact in the community."]
+   },
+    {
+      "tag": "employer_recruitment",
+     "patterns": ["Do employers recruit students on campus?", "Are there career fairs or job fairs?", "How does the college connect students with potential employers?"],
+      "responses": ["Employer recruitment is a common practice at many colleges. Career fairs, job fairs, and networking events are organized to connect students with potential employers. The college's career services office often plays a role in facilitating these connections."]
+    },
+    {
+      "tag": "alumni_association",
+     "patterns": ["How visible is your school's alumni association on campus?", "Does the college have an active alumni network?", "Are there opportunities to connect with alumni?"],
+     "responses": ["Many colleges have active alumni associations that offer networking opportunities, mentorship programs, and career support for current students. The visibility and engagement of the alumni association can vary, but efforts are often made to connect students with alumni."]
+    },
+   {
+     "tag": "hands-on_experiences",
+      "patterns": ["What kinds of hands-on or practical experiences have you had in and outside of the classroom?", "Are there opportunities for practical learning?", "How does the college emphasize experiential learning?"],
+      "responses": ["Colleges often provide opportunities for hands-on and practical experiences both inside and outside the classroom. These may include internships, research projects, fieldwork, service-learning, study abroad programs, and collaborative projects that enhance the learning process and offer real-world application of knowledge."]
+   },
+   
+     {
+  "tag": "Nec",
+     "patterns": [
+      "Tell me about the NEC",
+      "Tell me about the nec",
+      "information of nec college",
+     "Give me information about NEC",
+     "Give me information about nec",
+      "History of NEC",
+      "History of nec",
+      "nec history",
+      "about nec"
+     ],
+  
+    "responses": [
+     "Nepal Engineering College (NEC) is a leading engineering institution established in 1994."
+    ]
+     },
+    {
+      "tag":"nec_affiliation",
+      "patterns":[
+      "Which university is NEC affiliated with?",
+      "Is NEC a TU affiliated college?",
+      "Who is NEC associated with?",
+      "nec affiliation"
+      ],
+      "responses":[
+        "Nepal Engineering College (NEC) is affiliated with pokhra University, one of the oldest and most recognized universities in Nepal."
+      
+      ]
+    },
+    {
+      "tag":"nec_admission",
+      "patterns":[
+      "How can I get admission at NEC?",
+     "What is the admission process for NEC?",
+       "Tell me about NEC's enrollment procedure",
+       "admission process",
+       "admitted",
+       "admit",
+       "how to get seat in college?",
+       "seat",
+       "seat in college",
+       "nec category",
+       "how can i get into nec",
+       "getting into nec",
+       "what is the process of admission",
+       "how to take admission in your college?",
+       "admission",
+       "process to admit in college",
+       "process to admit"
+      ],
+      "responses":[
+      "To get admission at NEC, students must pass the entrance exam conducted by Pokhara University. Based on the results, they can apply for various programs offered by NEC."
+      ]
+    },
+    {
+      "tag":"nec_departments",
+      "patterns":[
+     "How many departments are there in NEC?",
+     "List the departments at Nepal Engineering College",
+     "how many department",
+     "department",
+     "department?",
+     "department name"
+      ],
+     "responses":[
+      "Departments of CSE, CE, CRE, AE, EEE, ECE, SH."
+     ]
+
+    },
+    {
+  "tag": "faculty",
+  "patterns": [
+    "What faculties are available at NEC?",
+    "faculty",
+    "faculty name",
+    
+    "Which engineering programs does the college offer?",
+    "Do you have civil or computer engineering?",
+    "List of faculties in the college"
+  ],
+  "responses": [
+    "Nepal Engineering College offers various faculties including Civil Engineering, Computer Engineering, Electronics and Communication Engineering, Electrical Engineering, and Architecture.",
+    "Some of the key faculties include Civil, Computer, Electronics & Communication, Electrical, and Architecture."
+  ]
+},
+
+
+    {
+     "tag": "CSE_HOD",
+     "patterns" :[
+      "Who is cse HOD",
+      "Where is computer science engineering HOD",
+      "cse hod",
+     "name of computer science engineering hod"
+              ],
+        "responses": [
+     "Asst.professor Anshu Ghimireis HOD of computer science engineering. Find more at https://www.nec.edu.np/"
+  
+   
+     ]
+    },
+    {
+  "tag": "syllabus",
+  "patterns": [
+    "Syllabus",
+    "What is the Engineering syllabus?",
+    "Timetable",
+    "What is the BE syllabus?",
+    "Can you give me the syllabus for BE?",
+    "Where can I find the class routine?",
+    "What subjects are there in Computer Engineering?",
+    "Show me the course structure"
+  ],
+  "responses": [
+    "The syllabus and timetable vary depending on the faculty and year of study. You can get detailed information from the academic section of NEC.",
+    "Each engineering program has its own course structure and schedule. Please refer to the official syllabus provided by the respective department.",
+    "NEC provides syllabus and class routines for each faculty and semester. For exact details, contact the academic department or check official notice boards."
+  ]
+},
+
+    {
+      "tag":"principal",
+      "patterns":[
+      "Who is the principal of NEC?",
+      "principal name",
+      "principal",
+      "Can you tell me the name of the principal of Nepal Engineering college?"
+      ],
+      "responses":[
+      " The principal of NEC is Associate professor Durgaprasad Bhandari"
+      ]
+      },
+      {
+         
+      "tag":"founders",
+      "patterns":[
+     "Who are the founders of NEC?",
+     "List the founders of Nepal Engineering College",
+     "Founders of NEC"
+      ],
+     "responses":[
+      "founders of NEC visit this website https://www.nec.edu.np/"
+     
+     ]
+    }, 
+
+ {
+  "tag": "nec_board_members",
+  "patterns": [
+    "Who are the board members of NEC?",
+    "List the board members of Nepal Engineering College",
+    "NEC board members",
+    "Board names",
+    "Who are in the board of directors of NEC?"
+  ],
+  "responses": [
+    "For the most up-to-date information on the Board Members of Nepal Engineering College (NEC), please visit the nec website https://www.nec.edu.np/"
+  ]
+},
+
+
+    {
+      "tag":"canteen",
+      "patterns":[
+        "food facilities",
+        "canteen facilities",
+        "canteen facility",
+        "is there any canteen?",
+        "is there cafetaria in college?",
+        "does college have canteen?",
+        "where is a canteen?",
+        "where is cafetaria?",
+        "canteen",
+        "cafetaria",
+        "menu in canteen",
+        "menu",
+        "food"
+      ],
+      "responses":[
+        "nec has canteen with variety of food available, types of stalls like 1) fast food 2) bakery food 3) soft drinking 4)rice food"
+        
+      ]
+    },
+
+    {
+  "tag": "general_query_permission",
+  "patterns": [
+    "Can I ask a question?",
+    "May I ask something?",
+    "May I ask question?",
+    "Can I ask you?",
+    "I have a question",
+    "Do you answer questions?"
+  ],
+  "responses": [
+    "Of course! What’s on your mind? If it’s about courses, admissions, facilities, or any college info, I’m here to help!"
+  ]
+},
+   {
+  "tag": "menu",
+    "patterns": [
+    "food menu",
+    "food in canteen",
+     "Whats there on menu",
+     "what is available in college canteen",
+     "what foods can we get in college canteen"
+     ],
+   "responses": [
+     "we serve varities of Biryani, Rice, Manchurian, Dosa, Puri, Bonda and many more on menu"
+              ]
+            },
+  {
+  "tag": "civil_hod",
+       "patterns": [
+       "Who is civil HOD",
+       "Where is civil HOD",
+       "civil hod",
+     "name of civil hod"
+              ],
+    "responses":[
+      "civil HOD- Assistant professor Ramesh Khanal"
+    ]
+  },
+  {
+    
+    "tag": "civilrural_hod",
+       "patterns": [
+     "Who is civil_rural HOD",
+     "Where is civil_rural HOD",
+     "civil_rural hod",
+    "name of civil_rural hod"
+       ],
+     "responses": [
+    "Assistant professor Sanjeev Bikram sah is HOD of civil_rural. Find more at https://www.nec.edu.np/"
+  
+
+     ]
+    },
+
+    {
+      
+    "tag": "electrical and electronics_hod",
+      "patterns": [
+      "Who is electrical and electronics HOD",
+      "Where is electrical & electronics HOD",
+      "electrical & electronics hod",
+     "name of electrical and electronics hod"
+              ],
+              "responses": [
+     " Assistant professor Yam Krishna paudel is HOD of electrical and electronics . Find more at https://www.nec.edu.np/"
+  
+    
+  ]
+},
+{
+
+    "tag": "electronics and communication_hod",
+       "patterns": [
+     "Who is electronics & communication HOD",
+     "Where is electronics & communication HOD",
+     "electronics & communication hod",
+    "name of electronics & communication hod"
+       ],
+     "responses": [
+    "Assistant professor Sachin Shrestha is HOD of electronics & communication. Find more at https://www.nec.edu.np/"
+  
+
+     ]
+    },
+
+    {
+
+    "tag": "science and humanities_hod",
+       "patterns": [
+     "Who is science & humanities HOD",
+     "Where is science & humanities HOD",
+     "electronics & comnication hod",
+    "name of lectronics & comnication hod"
+       ],
+     "responses": [
+    "Assistant professor Yuba Raj Gaire is HOD of science & humanities. Find more at https://www.nec.edu.np/"
+  
+
+     ]
+    },
+
+    {
+
+    "tag": "architecture_hod",
+       "patterns": [
+     "Who is architecture HOD",
+     "Where is architecture HOD",
+     "architecture hod",
+    "name of architecture hod"
+       ],
+     "responses": [
+    "Assistant professor Anil kumar Regmi is HOD of architecture. Find more at https://www.nec.edu.np/"
+  ]
+
+     
+    },
+    
+    {
+
+      "tag": "ask_payment_method",
+         "patterns": [
+       " How do I pay the application fee?",
+       "Can I pay through eSewa or bank?",
+      " What is the cost of application form?",
+       "Application fee kasari tirne?",
+      " Kati ho application form ko fee?",
+      "eSewa bata pay garna milcha?",
+       "How much is the form fee?",
+       "What are the payment options for the application?",
+       "Can I use Khalti for payment?"
+         ],
+       "responses": [
+        " You can pay the application fee online through eSewa, Khalti, or bank deposit. "
+      
+    ]
+  
+       
+      },
+
+      {
+        "tag": "transport",
+        "patterns": [
+          "How to avail transport facility?",
+          "transport ",
+          "where can i get transport details?",
+          "mode of transportation",
+          "how to get to college",
+          "buses for college",
+          "college buses",
+          "bus routes",
+          "list of buses for travelling"
+        ],
+        "responses": [
+          "You can find more details about transport here https://nec.edu.np/transportation/" 
+        ]
+      },
+
+      {
+        "tag": "infrastructure",
+        "patterns": [
+          "how is college infrastructure",
+          "infrastructure",
+          "college infrastructure"
+        ],
+        "responses": [
+          "Nepal Engineering College has a peaceful and green campus located in Changunarayan, Bhaktapur. It offers well-equipped laboratories, computer centers, modern classrooms, and internet-enabled facilities. You can learn more at https://nec.edu.np/"
+        ]
+      },
+
+      {
+        "tag": "sem",
+        "patterns": [
+          "exam dates",
+          "exam schedule",
+          "When is semester exam",
+          "Semester exam timetable",
+          "sem",
+          "semester",
+          "exam",
+          "when is exam",
+          "exam timetable",
+          "when is semester"
+        ],
+        "responses": [
+          "Semester exams at Nepal Engineering College are scheduled as per the Pokhara University academic calendar. You can check the latest exam schedule at https://nec.edu.np/notice/"
+        ]
+      },
+
+      {
+        "tag": "college_intake",
+        "patterns": [
+          "how many students are admitted in each program?",
+          "number of seats per branch in NEC",
+          "what is the intake capacity of NEC?",
+          "how many seats are available for computer engineering?",
+          "civil engineering ko kati seat huncha?",
+          "BE and BArch intake capacity?",
+          "how many students does NEC admit?",
+          "program wise seat number",
+          "NEC ko seat details dinu"
+        ],
+        "responses": [
+          "Nepal Engineering College offers the following seat allocations:\n- BE Civil Engineering: 144 seats\n- BE Civil & Rural Engineering: 48 seats\n- BE Computer Engineering: 96 seats\n- BE Electrical & Electronics Engineering: 48 seats\n- BE Electronics & Communication Engineering: 96 seats\n- B.Architecture: 48 seats\n- BE Civil for Diploma Holders (Evening): 48 seats\n\nYou can get official updates at: https://nec.edu.np/entrance/register"
+        ]
+      },
+
+      
+        {
+          "tag": "academic_calendar",
+          "patterns": [
+            "When does the semester start?",
+            "What is the academic calendar for 2025?",
+            "Semester dates for 2025",
+            "Tell me the semester schedule",
+            "Academic session dates",
+            "When will the next semester begin?"
+          ],
+          "responses": [
+            "The academic calendar for Nepal Engineering College is aligned with Pokhara University. For the latest updates on semester dates and schedules, please visit our official notice board: https://nec.edu.np/notice."
+          ]
+        },
+        {
+          "tag": "scholarships",
+          "patterns": [
+            "What scholarships are available?",
+            "How to apply for scholarships?",
+            "Are there any merit-based scholarships?",
+            "Tell me about scholarships at NEC",
+            "Scholarship eligibility and application process",
+            "Do you offer entrance test scholarships?"
+          ],
+          "responses": [
+            "Nepal Engineering College offers various scholarships, including merit-based, entrance test-based, and provincial scholarships. For detailed information on available scholarships and application procedures, please refer to our official eligibility criteria document: https://entrance.nec.edu.np/apply/public/downloads/eligibility_criteria.pdf."
+          ]
+        }
+      
+      
+      
+      
+      
+  ]
+}
+
+
+

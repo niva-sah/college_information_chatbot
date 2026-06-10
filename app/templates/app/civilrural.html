@@ -1,0 +1,108 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Civil and Rural Engineering{% endblock %}
+
+{% block content %}
+<style>
+
+  .civilrural-image {
+    text-align: center; /* Image लाई horizontally center गर्छ */
+    margin: 30px auto;
+    margin-left: 20px;
+  }
+  
+  .civilrural-image img {
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    display: inline-block; /* Center alignment का लागि */
+    border-radius: 8px; /* Optional: image लाई थोरै गोलाकार बनाउँछ */
+  }
+  .civilrural-description {
+    text-align: center;
+    line-height: 1.5;
+    margin: 30px auto;     /* top/bottom 30px, left/right auto */
+    max-width: 800px;
+    color: #000000;
+  }
+
+ 
+  
+  @media (max-width: 600px) {
+    .faculty-grid2 {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  .faculty-grid2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center; /* card लाई बीचमा राख्न */
+    gap: 20px; /* दुई card बीचको खाली ठाउँ 40px */
+    margin: 10px 15px;
+  }
+ 
+  .faculty-card2 {
+    width: 291px;
+    height: 169px;
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .faculty-card2 img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 8px;
+  }
+  .faculty-card2:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+</style>
+
+
+
+<section class="civil-section">
+  {% if civilrural %}
+  <div class="civilrural-image">
+    <img src="{{ civilrural.image.url }}" alt="civilrural Image" style="width:100%; max-height:400px; object-fit:cover;">
+  </div>
+  <div class="civilrural-description">
+    <p>{{ civilrural.description }}</p>
+  </div>
+{% endif %}
+</section>
+
+
+<section class="faculty-section">
+  <h2>Faculty Members</h2>
+  <div class="faculty-grid2">
+    {% for faculty in faculty_members %}
+    <div class="faculty-card2">
+      {% if faculty.image %}
+        <img src="{{ faculty.image.url }}" alt="{{ faculty.name }}">
+      {% else %}
+        <img src="{% static 'images/default-profile.png' %}" alt="No Image">
+      {% endif %}
+      <h3>{{ faculty.name }}</h3>
+      <p>{{ faculty.position }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% endblock %}

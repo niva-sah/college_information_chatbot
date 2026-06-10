@@ -1,0 +1,36 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Introduction – Nepal Engineering College{% endblock %}
+
+{% block content %}
+
+
+<style>
+  .architecture-link {
+    text-align: center;
+    margin: 40px auto;
+  }
+
+  .architecture-link a {
+    font-size: 18px;
+    color: #007bff;
+    text-decoration: none;
+  }
+
+  .architecture-link a:hover {
+    text-decoration: underline;
+  }
+</style>
+
+<section class="civil-section">
+  {% if archi and archi.link %}
+  <div class="architecture-link">
+    <a href="{{ archi.link }}" target="_blank">View Architecture Details</a>
+  </div>
+  {% endif %}
+</section>
+  
+
+{% endblock %}
+

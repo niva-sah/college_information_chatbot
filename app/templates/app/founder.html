@@ -1,0 +1,63 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}The Founders{% endblock %}
+
+{% block content %}
+<img src="{% static 'images/founders.jpg' %}" alt="The Founders" style="max-width: 100%; height: 550px; width:1260px ; margin-top: 30px; margin-left:30px">
+
+<h1 class="section-title">Founding Members</h1>
+
+<section class="wrapper">
+  <article class="card late">
+    <div class="img-box">
+      <img src="{% static 'images/deepak-bhattarai.jpg' %}" alt="Deepak Bhattarai">
+    </div>
+    <p class="designation">Late Prof. Dr. Deepak Bhattarai</p>
+  </article>
+
+  <article class="card">
+    <div class="img-box">
+      <img src="{% static 'images/hari-prasad-pandey.jpg' %}" alt="Hari Prasad Pandey">
+    </div>
+    <p class="designation">Mr. Hari Prasad Pandey</p>
+  </article>
+
+  <article class="card">
+    <div class="img-box">
+      <img src="{% static 'images/lambodar-neupane.jpg' %}" alt="Lambodar Neupane">
+    </div>
+    <p class="designation">Mr. Lambodar Neupane</p>
+  </article>
+
+  <article class="card">
+    <div class="img-box">
+      <img src="{% static 'images/lava-raj-bhattarai.jpg' %}" alt="Lava Raj Bhattarai">
+    </div>
+    <p class="designation">Er. Lava Raj Bhattarai</p>
+  </article>
+
+  <article class="card">
+    <div class="img-box">
+      <img src="{% static 'images/ram-ratna-upadhyay.jpg' %}" alt="Ram Ratna Upadhyay">
+    </div>
+    <p class="designation">Dr. Ram Ratna Upadhyay</p>
+  </article>
+
+  <article class="card late">
+    <div class="img-box">
+      <img src="{% static 'images/surya-bahadur-kc.jpg' %}" alt="Surya Bahadur K.C.">
+    </div>
+    <p class="designation">Late Mr. Surya Bahadur K.C.</p>
+  </article>
+
+  <article class="card">
+    <div class="img-box">
+      <img src="{% static 'images/upendra-gautam.jpg' %}" alt="Upendra Gautam">
+    </div>
+    <p class="designation">Dr. Upendra Gautam</p>
+  </article>
+</section>
+
+
+{% endblock %}

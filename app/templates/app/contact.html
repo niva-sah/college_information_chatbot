@@ -1,0 +1,26 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Introduction – Nepal Engineering College{% endblock %}
+
+{% block content %}
+
+<div class="form-image-container">
+  <div class="contact-form">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message..." rows="4" required></textarea>
+      <p class="error" id="errorMsg">❌ Please enter a valid email address!</p>
+      <p class="success" id="successMsg">✅ Form submitted successfully!</p>
+      <button type="submit" id="sendBtn" disabled>Send</button>
+    </form>
+  </div>
+   <div class="contact-image">
+    <img src="{% static 'images/contact-image.png' %}" alt="Contact Image" />
+  </div>
+</div>
+
+{% endblock %}
+

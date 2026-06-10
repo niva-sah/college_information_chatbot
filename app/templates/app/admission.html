@@ -1,0 +1,247 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Admission related information of – Nepal Engineering College{% endblock %}
+
+{% block content %}
+<style>
+    .banner-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 30px;
+        background-color: #f5f5f5;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        margin: 20px auto;
+        max-width: 1000px;
+    }
+
+    .banner-left {
+        flex: 1;
+        text-align: center;
+    }
+
+    .college-image {
+        max-width: 100%;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        transition: transform 0.3s ease;
+    }
+
+    .college-image:hover {
+        transform: scale(1.03);
+    }
+
+    @media (max-width: 768px) {
+        .banner-section {
+            flex-direction: column;
+            padding: 20px;
+        }
+    }
+
+    .banner-right {
+        flex: 1;
+        padding: 20px;
+        font-size: 16px;
+        color: #333;
+        text-align: center;
+        line-height: 1.6;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .banner-right p {
+        max-width: 500px;
+        margin: 0 auto;
+        display: -webkit-box;
+        -webkit-line-clamp: 5;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+
+
+    body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+.offered-programs-section {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #0a3a6a;
+    margin-bottom: 40px;
+}
+
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 24px;
+}
+
+.program-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease-in-out;
+}
+
+.program-card:hover {
+    transform: translateY(-5px);
+}
+
+.education-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.program-card h3 {
+    font-size: 20px;
+    color: #0a3a6a;
+    margin: 10px 0;
+}
+
+.program-card p,
+.msc-list li {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.program-type {
+    font-weight: bold;
+    color: #0072b1;
+}
+
+.program-type.evening {
+    color: #b71c1c;
+}
+
+.msc-list {
+    margin: 8px 0;
+    padding-left: 18px;
+}
+
+
+</style>
+
+<div class="banner-section">
+    <div class="banner-left">
+        {% if intro and intro.image %}
+            <a href="{{ intro.image.url }}" target="_blank">  <!-- link added -->
+                <img src="{{ intro.image.url }}" alt="NEC Campus" class="college-image">
+            </a>
+        {% endif %}
+    </div>
+</div>
+
+<div class="banner-right">
+    {% if intro and intro.description %}
+        <p>{{ intro.description }}</p>
+    {% endif %}
+</div>
+
+
+
+
+
+<section class="offered-programs-section">
+    <h2 class="section-title">Offered Programs</h2>
+    <div class="programs-grid">
+
+        <div class="program-card">
+<img src="https://media.istockphoto.com/id/1063723682/photo/hand-sketching-a-designer-villa-with-pool.jpg?s=612x612&w=0&k=20&c=SlIacvwSEEsZ-2imWLDk6dC0glhaWEg-pOGFSK4YQuI=" alt="B. Architecture" class="education-image">
+            <h3>B. Architecture</h3>
+            <p>A five-year program focused on planning, design, and conservation of built environments with aesthetics, sustainability, and comfort.</p>
+            <p><strong>Seats:</strong> 48</p>
+            <p class="program-type">Morning Program</p>
+        </div>
+
+        <div class="program-card">
+<img src="https://nec.edu.np/images/neccivil.jpg" alt="BE Civil Engineering" class="education-image">
+            <h3>BE Civil Engineering</h3>
+            <p>Designed to train engineers in infrastructure development, covering structures, water, transportation, environment, and surveying.</p>
+            <p><strong>Seats:</strong> 144</p>
+            <p class="program-type">Morning Program</p>
+        </div>
+
+        <div class="program-card">
+            <img src="https://nec.edu.np/images/cre.png" alt="BE Civil & Rural Engineering" class="education-image">
+            <h3>BE Civil & Rural Engineering</h3>
+            <p>Combines civil engineering with rural development to uplift infrastructure, services, and livelihood through integrated solutions.</p>
+            <p><strong>Seats:</strong> 48</p>
+            <p class="program-type">Morning Program</p>
+        </div>
+
+        <div class="program-card">
+            <img src="https://t3.ftcdn.net/jpg/03/27/26/24/360_F_327262492_XRZBgztHB3NFGR3YfFrkRHIHeMYw6oZU.jpg" alt="BE Civil (for Diploma Holders)" class="education-image">
+            <h3>BE Civil (for Diploma Holders)</h3>
+            <p>Designed for diploma graduates to enhance expertise in sustainable infrastructure and smart civil engineering practices.</p>
+            <p><strong>Seats:</strong> 48</p>
+            <p class="program-type evening">Evening Program</p>
+        </div>
+
+        <div class="program-card">
+            <img src="https://teamnepal.bidhee.net/media/course/images/CSE3.png" alt="BE Computer Engineering" class="education-image">
+            <h3>BE Computer Engineering</h3>
+            <p>A fusion of computer science and electronics, this program prepares students to innovate in software, hardware, and embedded systems.</p>
+            <p><strong>Seats:</strong> 58</p>
+            <p class="program-type">Morning Program</p>
+        </div>
+
+        <div class="program-card">
+            <img src="https://plus.unsplash.com/premium_photo-1661960643553-ccfbf7d921f6?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZWxlY3RyaWNhbCUyMGVuZ2luZWVyaW5nfGVufDB8fDB8fHww" alt="BE Electrical & Electronics" class="education-image">
+            <h3>BE Electrical & Electronics</h3>
+            <p>Covers power systems, generation, and transmission with a mix of electronics like circuits, embedded systems, and automation.</p>
+            <p><strong>Seats:</strong> 49</p>
+            <p class="program-type">Morning Program</p>
+        </div>
+
+        <div class="program-card">
+            <img src="https://oetrainingconsultancy.com/wp-content/uploads/2022/12/value-added-skills-for-electrical-electronics-engineers-img.jpg" alt="BE Information & Communication" class="education-image">
+            <h3>BE Information & Communication</h3>
+            <p>Focused on electronic circuits, communication systems, and the digital tech driving today's connected world.</p>
+            <p><strong>Seats:</strong> 98</p>
+            <p class="program-type">Morning Program</p>
+        </div>
+
+        <div class="program-card">
+            <img src="https://cps.nec.edu.np/images/team.jpg" alt="M.Sc. Programs" class="education-image">
+            <h3>M.Sc. Programs (2 years)</h3>
+            <ul class="msc-list">
+                <li>M.Sc. in Construction Management</li>
+                <li>M.Sc. in Interdisciplinary Water Resources Management</li>
+                <li>M.Sc. in Natural Resources Management</li>
+                <li>M.Sc. in Transportation Engineering and Management</li>
+            </ul>
+            <p><strong>Seats:</strong> 150</p>
+            <p class="program-type evening">Evening Program</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+{% endblock %}

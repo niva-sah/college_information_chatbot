@@ -1,0 +1,87 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ne">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Nepal Engineering College{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  
+  
+  {% include 'app/navbar.html' %}
+
+
+  <div class="social-icons">
+    <a href="https://www.facebook.com/neccollege" target="_blank" title="Facebook">
+      <img src="{% static 'images/facebook.png' %}" alt="Facebook" class="icon">
+    </a>
+    <a href="https://www.linkedin.com/school/nepal-engineering-college/" target="_blank" title="LinkedIn">
+      <img src="{% static 'images/linkedin.png' %}" alt="LinkedIn" class="icon">
+    </a>
+    <a href="https://www.youtube.com/@nepalengineeringcollege" target="_blank" title="YouTube">
+      <img src="{% static 'images/youtube.png' %}" alt="YouTube" class="icon">
+    </a>
+  </div>
+
+ 
+
+ 
+  <div class="content">
+    {% block content %}
+    {% endblock %}
+  </div>
+
+  
+<!-- Chat Icon -->
+<div id="chat-icon" onclick="toggleChat()">
+  <img src="{% static 'images/chat.png' %}" alt="Chat Icon">
+</div>
+
+<!-- Chat Box -->
+<div id="chat-box" class="hidden">
+  <div class="chat-header">
+    <span>Let's chat!</span>
+    <span onclick="toggleChat()" style="float: right; cursor: pointer;">&times;</span>
+  </div>
+
+  <!-- Name + Email input -->
+  <div id="user-info">
+    <input type="text" id="user-name" placeholder="Your name" required />
+    <input type="email" id="user-email" placeholder="Your email" required />
+   <button onclick="startChat()">Start Chat</button>
+
+
+  </div>
+
+
+
+<!-- Chat Body -->
+<div class="chat-body" id="chat-body"></div>
+
+<!-- Input Section: All in one line -->
+<div class="chat-input-area">
+<input type="text" id="user-input" placeholder="Type your message..." disabled>
+<button id="mic-btn" title="Start Dictation 🎤">🎤</button>
+<button onclick="sendMessage()" id="send-btn" disabled>Send</button>
+</div>
+</div>
+  {% include 'app/footer.html' %}
+
+  
+  <script src="{% static 'chat.js' %}"></script>
+
+
+
+
+
+
+
+      
+
+</body>
+</html>
+
+

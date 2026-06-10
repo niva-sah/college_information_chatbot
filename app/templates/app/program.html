@@ -1,0 +1,206 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Events – Nepal Engineering College{% endblock %}
+
+{% block content %}
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+    }
+
+.banner-image {
+    width: 712px;
+    max-height: 960px;
+    object-fit: cover;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 0;
+    margin-right: auto;
+    border-radius: 10px;
+}
+    
+    
+
+    .header {
+        background-color: #007bff;
+        color: white;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 25px;
+        text-align: center;
+    }
+
+    .header h1 {
+        margin: 0;
+        font-size: 28px;
+    }
+
+    .header p {
+        margin-top: 5px;
+        font-size: 14px;
+    }
+
+    .content-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .sidebar {
+        flex: 1 1 220px;
+    }
+
+    .main-content {
+        flex: 3 1 700px;
+    }
+
+    .sidebar ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .sidebar ul li {
+        margin-bottom: 10px;
+    }
+
+    .sidebar ul li a {
+        text-decoration: none;
+        color: #333;
+        background-color: #eee;
+        display: block;
+        padding: 10px 15px;
+        border-radius: 6px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+    }
+
+    .sidebar ul li a.active,
+    .sidebar ul li a:hover {
+        background-color: #007bff;
+        color: white;
+    }
+
+    .event-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+
+    .event-table th,
+    .event-table td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+        vertical-align: top;
+    }
+
+    .event-table th {
+        background-color: #f7f7f7;
+        font-weight: 600;
+        color: #444;
+    }
+
+    .event-table tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .event-table a {
+        color: #007bff;
+        text-decoration: none;
+    }
+
+    .event-table a:hover {
+        text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+        .content-wrapper {
+            flex-direction: column;
+        }
+
+        .sidebar,
+        .main-content {
+            width: 100%;
+        }
+    }
+</style>
+
+
+{% if events and events.0.image %}
+<div style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 50px;">
+    <!-- Left side: Image -->
+    <img src="{{ events.0.image.url }}" alt="Event Banner"
+         style="width: 712px; height: 960px; border-radius: 10px; object-fit: cover;">
+
+    <!-- Right side: Text -->
+    <div style="color: black; text-align: left; margin-left: 60px; margin-top: 140px;">
+        <p style="font-size: 24px; margin: 5px 0;">All college events are listed here.</p>
+        <p style="font-size: 24px; margin: 5px 0;">Get updates on exams, workshops, and more.</p>
+        <p style="font-size: 24px; margin: 5px 0;">Download notices and important files easily.</p>
+        <p style="font-size: 24px; margin: 5px 0;">Browse events by category quickly.</p>
+        <p style="font-size: 24px; margin: 5px 0;">Responsive design for all devices.</p>
+    </div>
+</div>
+{% endif %}
+
+
+
+
+
+
+
+
+      
+
+
+    <div class="content-wrapper">
+        <div class="sidebar">
+            <ul>
+                <li><a href="#" class="active">All Events</a></li>
+                <li><a href="#">Exam Division Events</a></li>
+                <li><a href="#">Academic Department Events</a></li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <h2 style="margin-bottom: 15px;">Latest Events</h2>
+            <table class="event-table">
+                <thead>
+                    <tr>
+                        <th>Title</th>
+                        <th>Details</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for event in events %}
+                    <tr>
+                        <td>{{ event.title }}</td>
+                        <td>
+                            {% if event.details %}
+                                {{ event.details }}
+                            {% elif event.file %}
+                                <a href="{{ event.file.url }}" target="_blank">Click to Download</a>
+                            {% else %}
+                                N/A
+                            {% endif %}
+                        </td>
+                        <td>{{ event.date|date:"Y-m-d" }}</td>
+                    </tr>
+                    {% empty %}
+                    <tr>
+                        <td colspan="3">No events found.</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Introduction – Nepal Engineering College{% endblock %}
+
+{% block content %}
+
+
+<style>
+  .civilrural-link {
+    text-align: center;
+    margin: 40px auto;
+  }
+
+  .civilrural-link p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+  }
+
+  .civilrural-link a {
+    font-size: 18px;
+    color: #007bff;
+    text-decoration: none;
+  }
+
+  .civilrural-link a:hover {
+    text-decoration: underline;
+  }
+</style>
+
+<section class="civilrural-section">
+  {% if civilrural and civilrural.link %}
+  <div class="civilrural-link">
+    <p>Click below to view the Civil and rural Engineering department's result:</p>
+    <a href="{{ civilrural.link }}" target="_blank">View Civil and rural Engineering Result</a>
+  </div>
+  {% endif %}
+</section>
+  
+{% endblock %}
+

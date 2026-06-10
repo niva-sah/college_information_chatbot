@@ -1,0 +1,41 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Introduction – Nepal Engineering College{% endblock %}
+
+{% block content %}
+
+<style>
+  .electrical-link {
+    text-align: center;
+    margin: 40px auto;
+  }
+
+  .electrical-link p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+  }
+
+  .electrical-link a {
+    font-size: 18px;
+    color: #007bff;
+    text-decoration: none;
+  }
+
+  .electrical-link a:hover {
+    text-decoration: underline;
+  }
+</style>
+
+<section class="electrical-section">
+  {% if electrical and electrical.link %}
+  <div class="electrical-link">
+    <p>Click below to view the Electrical Engineering department's result:</p>
+    <a href="{{ electrical.link }}" target="_blank">View Electrical Engineering Result</a>
+  </div>
+  {% endif %}
+</section>
+
+{% endblock %}
+

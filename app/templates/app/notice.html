@@ -1,0 +1,110 @@
+{% extends 'app/base.html' %}
+{% load static %}
+
+{% block title %}Notice Board{% endblock %}
+
+{% block content %}
+<style>
+
+  .notice-container {
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    margin-top: 0px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  .notice-image {
+    width: 1100px;
+    height: 400px;
+   
+    object-fit: cover;
+   
+    margin-bottom: 15px;
+    border-radius: 10px;
+  }
+
+  .notice-title-date {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #064e88;
+    margin-bottom: 10px;
+  }
+
+  .upload-date {
+    font-weight: normal;
+    font-size: 14px;
+    color: gray;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    text-decoration: none;
+    margin: 5px;
+    border-radius: 6px;
+    display: inline-block;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s ease;
+  }
+
+  .view-btn {
+    background: linear-gradient(to right, #8b0000, #b22222);
+    color: white;
+  }
+
+  .view-btn:hover {
+    background: linear-gradient(to right, #b22222, #8b0000);
+  }
+
+  .download-btn {
+    background: linear-gradient(to right, #4b0000, #800000);
+    color: white;
+  }
+
+  .download-btn:hover {
+    background: linear-gradient(to right, #800000, #4b0000);
+  }
+
+  .button-group {
+    text-align: center;
+    margin-top: 20px;
+  }
+</style>
+
+
+
+
+<section class="notice-container">
+  {% for notice in notices %}
+    {% if notice.image %}
+    <img src="{{ notice.image.url }}" alt="Notice Image" style="width: 1375px; height: 400px; object-fit: cover; border-radius: 10px;">
+    {% endif %}
+
+    <div class="notice-title-date">
+      <div class="notice-title">🔔 {{ notice.title }}</div>
+      <div class="upload-date">📅 Uploaded on {{ notice.upload_date }}</div>
+    </div>
+
+    {% if notice.description %}
+    <p class="notice-description" style="text-align: center;">{{ notice.description }}</p>
+    {% endif %}
+
+    {% if notice.file %}
+      <div class="button-group">
+        <a href="{{ notice.file.url }}" class="btn view-btn" target="_blank">👁 View Details</a>
+        <a href="{{ notice.file.url }}" class="btn download-btn" download>⬇ Download</a>
+      </div>
+    {% endif %}
+
+    <hr>
+  {% empty %}
+    <p>No notices available.</p>
+  {% endfor %}
+</section>
+{% endblock %}
